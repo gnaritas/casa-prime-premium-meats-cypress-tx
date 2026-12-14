@@ -100,3 +100,7 @@ h2{font-family:Georgia,serif;font-size:1.9rem;line-height:1.15;margin-bottom:10p
 .footline{margin-top:30px;padding-top:16px;border-top:1px solid #43332b;color:#8d7c68;font-size:.85rem;text-align:center}
 .pageh{font-family:Georgia,serif;font-size:2.1rem;line-height:1.12;font-weight:700;margin-bottom:10px}
 .sec-dark .pageh,.sec-char .pageh{color:var(--cream)}
+
+/* cream-section outline buttons: cream text on cream = invisible; ink it */
+section:not([class]) .btn,.gph-sec .btn{color:var(--ink);border-color:#bda87e}
+section:not([class]) .btn:hover,.gph-sec .btn:hover{color:var(--ox);border-color:var(--ox)}

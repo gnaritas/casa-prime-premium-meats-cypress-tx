@@ -1,0 +1,62 @@
+{
+ "slug": "casa-prime-premium-meats-cypress-tx",
+ "biz": "Casa Prime Premium Meats",
+ "detail_name": "Casa Prime Premium Meats",
+ "matched_name": "Casa Prime Premium Meats",
+ "matched_addr": "9430 Fry Rd Suite 1000, Cypress, TX 77433",
+ "fid": "0x8640d7e1b5cafd53:0x52efb9721cffb334",
+ "source": "google-maps-listing",
+ "harvested": "2026-12-14T13:36:17-0800",
+ "count": 6,
+ "photos": [
+  {
+   "file": "photo-1.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLc01w3VZ7_Xgop31FZyMf66Pcq3EAVP66pF9YuX5hfZQlKlTiE5lpck9d5dcUVNkur-fhrqS0uRw--sfo-DDcHLvsdnEkndhNe3Bmql048PZu2AjBvyqTc52eaHlLXFaib5QQFYjlQAqMTs=w900-h675-p-k-no",
+   "bytes": 178624,
+   "w": 900,
+   "h": 675,
+   "sha256": "37bb9154a7bf6ce2"
+  },
+  {
+   "file": "photo-2.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfZu59rTTWpRty-RO9gvJ8qvIbH12kb4Cs1qVjzmfxaK4c-opRB3sjpv05K_btrf4GwQnQGPsEDaDY87K7SNbir4DqcUUilGhdNHjwvN-m1hTA6DffgW8nBejMtW19F0iD-sZcL=w900-h675-p-k-no",
+   "bytes": 135414,
+   "w": 900,
+   "h": 675,
+   "sha256": "0a7c8664c7580c31"
+  },
+  {
+   "file": "photo-3.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdlMgpv8cSjeZ1ehcyKBNwRDzWeBTYO4vRdowI85Ys1qK8WghOXGPAl7hOrOCnXszIeqpSZ-zTO6cFeqAQZMJQFqGdboWiLQTGaJrmMGzRDCK1vRI0IfZrMXnNqfQZp3j5LZy89x4FYLUZ3=w900-h675-p-k-no",
+   "bytes": 116063,
+   "w": 900,
+   "h": 675,
+   "sha256": "9e2e5e61c50cfccf"
+  },
+  {
+   "file": "photo-4.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLf5_g00Gx2-3dJXVGj-T7pSDsW4HS024dpDZgLZYVdLfeadvQAo5aFF7NaAlmS9qPEK9oecaVRmLRJoQ86EL9xHRIS9sYYaKFwhYo2USj0ZuvSQo9o5faWTmEw57GbfrpiCJmECvRDC26AW=w900-h675-p-k-no",
+   "bytes": 114320,
+   "w": 900,
+   "h": 675,
+   "sha256": "6091d5623ef82ba1"
+  },
+  {
+   "file": "photo-5.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdlf56T34Md9mcysZ2xvw6i1rU2cmJ5EB5ePVABKSHRs09LoKUmLZsF8ngPJUpZPJmSvvcf-_prqra69N_Vva9vOBHGd8Q13zdnuNmxBr67hiy8nK6wGfhhGiA2LWq4zZwvPy3hO-VwlY0=w900-h675-p-k-no",
+   "bytes": 77484,
+   "w": 900,
+   "h": 675,
+   "sha256": "5616fb6569880b36"
+  },
+  {
+   "file": "photo-6.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLe76jHK_BNnzneIqn6m3he-oUqksws_Olsu2axddQ1MgE3mpIUBBqL_AkPhfzKxDMNpMk0AFJ9mvymbJRNdOv8Mezl0hKXe0alWp7Sg5AuObzEjLny_a7y7wYtfWJLNpsc2N9nTVR7KHI4=w900-h675-p-k-no",
+   "bytes": 116354,
+   "w": 900,
+   "h": 675,
+   "sha256": "04aead403837d22a"
+  }
+ ],
+ "photos_available_on_listing": 10
+}

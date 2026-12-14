@@ -98,3 +98,5 @@ h2{font-family:Georgia,serif;font-size:1.9rem;line-height:1.15;margin-bottom:10p
 .foot p{color:var(--sand);font-size:.95rem}
 .foot a{color:var(--cream)}
 .footline{margin-top:30px;padding-top:16px;border-top:1px solid #43332b;color:#8d7c68;font-size:.85rem;text-align:center}
+.pageh{font-family:Georgia,serif;font-size:2.1rem;line-height:1.12;font-weight:700;margin-bottom:10px}
+.sec-dark .pageh,.sec-char .pageh{color:var(--cream)}
